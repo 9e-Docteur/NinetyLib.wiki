@@ -10,8 +10,7 @@ Welcome to the Ninety's Lib wiki!
 
 ## List of change
 Useful to find a method which has changed in another version.
- | 1.0         | 
- |:---------------:| 
- |      1    | 
- |       2   |  
- |       3   |    
+ | 1.0         | 2.0         | 
+ |:---------------:| :---------------:| 
+ |addShiftableInformations    | setShiftableTooltip    | 
+ 
