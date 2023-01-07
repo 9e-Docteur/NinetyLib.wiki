@@ -7,3 +7,11 @@ Welcome to the Ninety's Lib wiki!
 * [Player's part texture](https://github.com/9e-Docteur/NinetyLib/wiki/Get-a-player's-texture)<br />
 * [Player's in-game informations](https://github.com/9e-Docteur/NinetyLib/wiki/Get-player-in-game-informations)<br />
 * [Read informations or show image from the web](https://github.com/9e-Docteur/NinetyLib/wiki/Read-informations-or-show-image-from-the-web)<br />
+
+## List of change
+Useful to find a method which has changed in another version.
+ | 1.0         | 
+ |:---------------:| 
+ |      1    | 
+ |       2   |  
+ |       3   |    
