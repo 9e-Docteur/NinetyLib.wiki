@@ -1,28 +1,12 @@
 # Start
-First go in your mod's main class, put in your class this line :
+First go in your mod's client proxy class or your clientSetup method and put this line :
 
 ```java
-Utils.Discord discord = new Utils.Discord(yourAppId, state, detail, largeImage, largeImageText);
+Utils.Discord.startRPC(yourAppId, state, detail, largeImage, largeImageText);
 ```
 This line will configure the RPC.
 
-## Add buttons
-You can add button, 2 maximums. You can add the button, like so : 
+## Add also a small image 
 ```java
-Utils.Discord discord = new Utils.Discord(yourAppId, state, detail, largeImage, largeImageText, button1Text, button1url);
-```
-Here you have one button.
-
-For a seconds, just add thoses : 
-```java
-Utils.Discord discord = new Utils.Discord(yourAppId, state, detail, largeImage, largeImageText, button1Text, button1url, button2Text, button2url);
-```
-
-## Starting the RPC
-To start your RPC, go in your clientSetup function or your ClientProxy class, and add this : 
-```java
-private void clientSetup(final FMLClientSetupEvent event) {
-        ...
-        Utils.Discord.startRPC(appId);
-}
+Utils.Discord.startRPC(yourAppId, state, detail, largeImage, largeImageText, smallImage, smallImageText);
 ```
